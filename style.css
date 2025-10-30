@@ -1,0 +1,36 @@
+body{
+    background-color: #f0f8ff;
+}
+
+.container{
+    width: 400px;
+    margin: auto;
+    background-color: #ffffff;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(10, 10, 10, 0.5);
+    border-radius: 20px;
+}
+
+.head2{
+    text-align: center;
+    color: #333333;
+    font-family: Copperplate, Papyrus, fantasy;
+    background-color: lightblue;
+    margin: 0px;
+    padding: 50px;
+    border-radius: 20px;
+}
+
+#footerText{
+    text-align: center;
+    color: hsl(189, 9%, 57%);
+    font-family: 'Arial', sans-serif;
+    margin-top: 20px;
+}
+
+.ige{
+    text-align: center;
+    color: lightgray;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    margin-top: 15px;
+}
